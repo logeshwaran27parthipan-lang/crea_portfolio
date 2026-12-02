@@ -80,8 +80,8 @@ function hdPatch(d){try{var old=d.querySelector('.nav');if(!old||d.getElementByI
  var html='<header class="hd hd-nt" id="hd"><input type="checkbox" id="hd-tg" class="hd-tg" aria-label="Menu"><div class="hd-in">'
  +'<a class="hd-logo" href="index.html" aria-label="CREA home"><span class="hd-c" aria-hidden="true"><span class="hd-em"><img src="'+src+'" alt=""></span><span class="hd-wm"><img src="'+src+'" alt=""></span></span><span class="hd-s" aria-hidden="true"><span class="hd-em"><img src="'+src+'" alt=""></span></span></a>'
  +'<div class="hd-lc"><label class="hd-burger" for="hd-tg" aria-label="Open menu">'+BI+'</label><nav class="hd-l" aria-label="Primary">'+lk(0)+lk(1)+lk(2)+'</nav></div>'
- +'<div class="hd-r">'+lk(3)+'<span class="hd-loc">Since 1954 · Vellore</span><a class="hd-shop" href="/shop" aria-label="Shop online"><span>Shop online</span>'+bag+'</a></div></div>'
- +'<div class="hd-m"><label class="hd-x" for="hd-tg" aria-label="Close menu">'+XI+'</label>'+lk(0)+lk(1)+lk(2)+lk(3)+'<a class="hd-shop" href="/shop">Shop online '+bag+'</a></div></header>';
+ +'<div class="hd-r">'+lk(3)+'<span class="hd-loc">Since 1954 · Vellore</span><a class="hd-shop" href="shop.html" aria-label="Shop online"><span>Shop online</span>'+bag+'</a></div></div>'
+ +'<div class="hd-m"><label class="hd-x" for="hd-tg" aria-label="Close menu">'+XI+'</label>'+lk(0)+lk(1)+lk(2)+lk(3)+'<a class="hd-shop" href="shop.html">Shop online '+bag+'</a></div></header>';
  var st=d.createElement('style');st.id='crea-hd-css';st.textContent=HCSS;d.head.appendChild(st);
  old.insertAdjacentHTML('beforebegin',html);old.style.setProperty('display','none','important');
  calc(d);sync(d);
