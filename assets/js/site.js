@@ -9,7 +9,7 @@
     }
     toast.textContent = msg; toast.style.opacity = 1; clearTimeout(timer); timer = setTimeout(() => { toast.style.opacity = 0; }, 2600);
   };
-  const ALIAS = { '/work': 'works.html', '/work/projects': 'works.html', '/work/categories': 'works.html', '/services': 'services.html', '/enquiry': 'enquiry.html' };
+  const ALIAS = { '/work': 'works.html', '/work/projects': 'works.html', '/work/categories': 'works.html', '/services': 'services.html', '/enquiry': 'enquiry.html', '/shop': 'shop.html' };
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     const h = a.getAttribute('href');
@@ -18,6 +18,6 @@
     e.preventDefault();
     const m = h.match(/^([^?#]*)(.*)$/);
     if (ALIAS[m[1]]) location.href = ALIAS[m[1]] + m[2];
-    else say(m[1] === '/shop' ? 'The shop opens soon.' : 'This document is available on request.');
+    else say('This document is available on request.');
   }, true);
 })();
